@@ -1,6 +1,14 @@
 # TrendChartsForArchivarius
 Графики трендов для архиватора
 
+## Быстрый запуск (для защиты)
+
+1. Установить PostgreSQL и Node.js LTS.
+2. Заполнить `.env`.
+3. Запуск:
+   - Вариант без PowerShell-политик: `RUN_DEMO.cmd`
+   - Или PowerShell разово: `powershell -ExecutionPolicy Bypass -File .\RUN_DEMO.ps1`
+
 ## ТЗ
 
 Отдельная страница для просмотра графиков трендов. Обыкновенный xy граф, белый фон, динамический компонент. Получает инфу запросом к серверу (развернут там же, где и фронт). `/api/trends/?x=[{dt_interval}]&y={col}&online={bool}`
