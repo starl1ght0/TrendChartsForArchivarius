@@ -3,6 +3,8 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
+    "init-db": "node scripts/init-test-db.js",
+    "demo": "npm run init-db && npm run start",
     "start": "node index.js",
     "dev": "nodemon index.js"
   },
